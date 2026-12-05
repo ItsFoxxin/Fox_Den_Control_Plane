@@ -1,10 +1,10 @@
-# Repository Profile — fill once per repository (v1.3)
+# Repository Profile — fill once per repository (v1.4 candidate)
 
 This is configuration DATA, not a replacement for actual repository policy. Replace bracketed values before use. Do not upload a template with unresolved placeholders and treat it as verified.
 
 - **Display name:** `[REPOSITORY_DISPLAY_NAME]` (e.g., FoxForge)
 - **GitHub repository:** `[OWNER/REPO]` (e.g., ItsFoxxin/FoxForge)
-- **ChatGPT development Project:** `OPS | [REPOSITORY_DISPLAY_NAME]`
+- **ChatGPT development Project:** `DEV | [REPOSITORY_DISPLAY_NAME]`
 - **Integration/PR base branch:** `[VERIFY_WITH_GITHUB]`
 - **Default/stable/release branch:** `[VERIFY_WITH_GITHUB]`
 - **Current objective/milestone:** `[OWNER_SPECIFIED_PRIORITY or NONE]`

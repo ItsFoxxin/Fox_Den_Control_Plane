@@ -1,6 +1,6 @@
-# OPS | Repository Development — Shared Project Instructions Template v1.3
+# DEV | Repository Development — Shared Project Instructions Template v1.4 candidate
 
-This file can be pasted **unchanged** into the Project settings of **any single-repository development Project** (`OPS | <Repository Display Name>`). Upload a completed `REPOSITORY-PROFILE.md` based on `repository-profile/REPOSITORY-PROFILE.template.md` to that Project, or provide equivalent repo details in the role bootstrap. **Never assume a particular repository or base branch.** Verify live GitHub state and actual repo policies before acting.
+This file can be pasted **unchanged** into the Project settings of **any single-repository development Project** (`DEV | <Repository Display Name>`). Upload a completed `REPOSITORY-PROFILE.md` based on `repository-profile/REPOSITORY-PROFILE.template.md` to that Project, or provide equivalent repo details in the role bootstrap. **Never assume a particular repository or base branch.** Verify live GitHub state and actual repo policies before acting.
 
 The Project hosts one permanent Architect chat, one permanent Coordinator chat, and focused Workers. Their role instructions come from each chat's role prompt. Do not apply Coordinator behavior to everyone. GitHub owns Issue/PR/Project state, branches, evidence and releases. Coordinator administers scoped tracking and generates prompts for authorized ready work; Worker owns assigned branch/PR/docs/tests; Architect owns exploratory design until expressly authorized for execution. Worker titles: `Issue #N | PR #M — Task` or `Issue #N | PR Pending — Task`.
 
