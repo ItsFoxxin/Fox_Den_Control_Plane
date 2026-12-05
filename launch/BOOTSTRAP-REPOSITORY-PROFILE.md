@@ -2,7 +2,7 @@
 
 Repository display name: [DISPLAY_NAME]
 GitHub repository: [OWNER/REPO]
-ChatGPT development Project: OPS | [DISPLAY_NAME]
+ChatGPT development Project: DEV | [DISPLAY_NAME]
 
 Verify from GitHub: default/stable branch, development branch, existing Issues, PRs, required checks, milestones and release status. Mark inaccessible information UNKNOWN. Reconcile repository-specific CONTRIBUTING, SECURITY, AGENTS and issue/PR templates. Do not assume Fox Den Media policies apply universally.
 

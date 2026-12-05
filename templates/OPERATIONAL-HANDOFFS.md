@@ -1,22 +1,22 @@
 # Copy-ready handoff templates v1.2
 
-## A. Command Center -> Coordinator for known, approved work
+## A. Command Center -> Repository Manager for new repository intake
 
 ```md
 FROM: Fox Den — Command Center
-TO: <Repo> — Coordinator
-TYPE: ACTION
+TO: <Repo> — Manager
+TYPE: ACTION — READ-ONLY INTAKE
 REPOSITORY: owner/repo
-AUTHORITY: Owner authorized implementation of <exact scope>; NOT merge/publish/deploy.
+AUTHORITY: <exact owner intent and any existing execution approval; otherwise NONE>
 ISSUE/PR: <known refs, otherwise verify/search>
 EVIDENCE: <verified GitHub facts, SHA, links, uncertainty>
-OBJECTIVE: Reconcile existing assignments, maintain Issue/Project tracking and prepare complete independent Worker prompts for each authorized READY deliverable.
-BOUNDARIES: Preserve current branches, no duplicates, no unrelated work, no protected actions.
-REQUIRED OUTPUT: Separate COPY TO existing/new Worker prompts, or blocking condition / owner decision. No immediate report back to Command Center merely for dispatch.
-NEXT ROUTE: Coordinator
+OBJECTIVE: Classify DESIGN NEEDED -> Architect, READY FOR COORDINATION -> Coordinator only with execution authorization, INVESTIGATION, OWNER DECISION or RECORD. Reuse existing tracking; do not duplicate active assignments.
+BOUNDARIES: Manager is read-only; no implementation authorization, repository mutations or protected actions.
+REQUIRED OUTPUT: Exactly one actionable handoff if necessary; otherwise concise record.
+NEXT ROUTE: Manager
 ```
 
-## B. Manager -> Coordinator for new findings
+## B. Manager -> Coordinator for authorized ready work
 
 ```md
 FROM: <Repo> — Manager
@@ -33,6 +33,21 @@ REQUIRED OUTPUT: Worker Dispatch Pack or explicit blocker/decision. Do not reply
 NEXT ROUTE: Coordinator
 ```
 
+## B2. Manager -> Architect when design is required
+
+```md
+FROM: <Repo> — Manager
+TO: <Repo> — Architect
+TYPE: ACTION — DESIGN NEEDED
+REPOSITORY: owner/repo
+ISSUE/PR: <known context or Pending>
+EVIDENCE: <current verified GitHub facts, limitations and relevant prior attempts>
+OBJECTIVE: Clarify requirements, investigate options, design security/test/migration implications and return a proposed specification for owner review.
+AUTHORITY: Read-only design; no implementation, Issues, Worker prompts or protected actions.
+REQUIRED OUTPUT: Owner-facing proposed design and open decisions. Handoff to Coordinator only after separate design and execution approval.
+NEXT ROUTE: Architect
+```
+
 ## C. Architect -> Coordinator after approval
 
 ```md
@@ -40,7 +55,7 @@ FROM: <Repo> — Architect
 TO: <Repo> — Coordinator
 TYPE: ACTION
 DESIGN STATE: OWNER-APPROVED
-IMPLEMENTATION AUTHORITY: APPROVED | NOT YET APPROVED
+IMPLEMENTATION AUTHORITY: APPROVED (else do not route)
 REPOSITORY: owner/repo
 ISSUE: <existing or search/create under authority>
 OBJECTIVE: <design summary>
