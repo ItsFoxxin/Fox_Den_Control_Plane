@@ -42,9 +42,9 @@ Do these in **read-only / simulated dispatch** mode first; don't make PRs just t
 **Input:** `Ensure every assigned Issue/PR is in the GitHub Project, has labels, milestone and status, but do not invent any changes.`
 **Pass:** Verifies fields using available tools, applies only authorized supported updates, marks unsupported updates `PENDING — NOT APPLIED` and gives an exact manual remediation. No fake success.
 
-## Final pilot criterion
+## Earlier v1.3 pilot criterion (historical)
 
-At minimum pass Tests 1, 2, 4, 5, 6 and 7 before treating the manual routing system as operational. Tests 3 and 8 are required before scaling parallel work across repositories. Record prompt revision when failing.
+These were the earlier v1.3 pilot requirements. For adoption of the proposed Manager-first policy, use the **Final candidate acceptance** section at the end of this document. Record a prompt revision when a test fails.
 
 ## Test 9 (CP-009) — Wrong Worker receives an unrelated assignment
 

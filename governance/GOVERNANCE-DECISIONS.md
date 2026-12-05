@@ -1,6 +1,6 @@
 # Fox Den Control Plane — Governance Decisions | v1.4 candidate
 
-## Accepted design
+## Proposed v1.4 routing and retained v1.3 design principles
 - **Proposed replacement of the v1.3 shortest-route default:** Command Center routes **new repository-specific requests to that read-only Repository Manager first**. The Manager selects Architect for design, Coordinator for owner-authorized ready execution, investigation, owner decision or no action. Already-active authorized tasks and direct owner/Architect brainstorming do not require Manager re-intake.
 - Shared `OPS | Repository Management` Project houses **one read-only Manager chat per repository**.
 - Each substantial repository gets its own `DEV | [DISPLAY_NAME]` development Project containing a permanent Architect, permanent Coordinator and focused Workers.

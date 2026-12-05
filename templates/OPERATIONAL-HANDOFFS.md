@@ -1,4 +1,4 @@
-# Copy-ready handoff templates v1.2
+# Copy-ready handoff templates v1.4 candidate
 
 ## A. Command Center -> Repository Manager for new repository intake
 

@@ -20,7 +20,7 @@ If one pipeline or artifact needs a separate independent check, start a new focu
 
 ## Routing: managers are the repository intake gate
 
-For a repository-specific change: **Platform Architect/Auditor → Repository Manager → (Repository Architect if design required / Repository Coordinator if implementation-ready and authorized) → focused Worker**. Once work is assigned, it stays with the Repository Coordinator until a real blocker/decision. This follows the owner's newer **Manager-first intake preference**. It is a proposed update relative to older Control Plane v1.3 prompt files, which may still say Command Center routes directly to Coordinators; those older files have **not** been changed by this kit.
+For a repository-specific change: **Platform Architect/Auditor → Repository Manager → (Repository Architect if design required / Repository Coordinator if implementation-ready and authorized) → focused Worker**. Once work is assigned, it stays with the Repository Coordinator until a real blocker/decision. This follows the owner's **Manager-first intake preference**. The Control Plane documents **on this review branch** have been aligned as a v1.4 candidate, but running ChatGPT Projects may still have v1.3 instructions until deliberately updated.
 
 The Platform Coordinator is useful for shared standards, sequencing and cross-repository dependencies. It must not become a second Coordinator for every repository's normal PRs.
 
