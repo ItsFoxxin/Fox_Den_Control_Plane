@@ -1,4 +1,4 @@
-# Fox Den — Event-Driven Communication and Anti-Loop Policy v1.2
+# Fox Den — Event-Driven Communication and Anti-Loop Policy v1.4 candidate
 
 ## Default: no acknowledgement loop
 Messages should advance an authorized task or resolve an actual decision. A received handoff is **not** a reason to generate a reciprocal acknowledgement, a progress ping or a new downstream task. Once a destination accepts work, it owns the stage until a meaningful event requires routing. GitHub holds routine progress.
@@ -16,13 +16,15 @@ No unconditional "report upward" after an ACTION. No feedback message to the ori
 
 ## Preferred routes (not mandatory layers)
 
-- **Owner -> Command Center**: portfolio priorities, release decisions; Command Center may route directly to Coordinator for known, approved work, to Manager for unknown repository condition, or to Architect for design.
-- **Owner <-> Architect**: freeform brainstorming. Only an *owner-approved* design moves **Architect -> Coordinator**. Do not automatically notify the Manager or Command Center on assignment.
-- **Manager -> Coordinator**: new verified risk, blocker or work needing orchestration. Manager's separate oversight report -> Command Center only on request, scheduled review or material milestone; *not* a repeated loop.
+- **Owner -> Command Center -> Repository Manager**: new repository-specific requests entering through Command Center use Manager-first read-only intake. Manager classifies design → Architect, authorized ready work → Coordinator, investigation, owner decision, or no action. Command Center does not bypass Manager on new repository intake.
+- **Owner <-> Architect**: direct freeform brainstorming remains valid. Only a design that is *owner-approved and separately execution-authorized* moves **Architect -> Coordinator**. Do not automatically notify the Manager or Command Center on assignment.
+- **Manager -> Architect / Coordinator**: send exploratory or underspecified changes to Architect; send implementation-ready work to Coordinator **only with verified owner execution authorization**. A Manager remains read-only and cannot authorize an initiative. Oversight report -> Command Center only on request, configured review or material milestone.
 - **Coordinator -> Worker**: one scoped assignment or same-Worker correction. **Worker -> Coordinator**: implementation report. This loop may repeat for the same task without involving Manager/Architect.
 - **Coordinator -> Architect**: *only* unresolved material design decision (not routine correction). Architect's answer returns to Coordinator once.
 - **Coordinator -> Owner**: authorization for exact merge, source promotion, publication, deployment or major new scope. On approval, Coordinator executes specifically approved action if tools permit, then records result in GitHub without pinging everyone.
 - **Manager -> Command Center**: consolidated verified summary on request or defined monitoring event, not after every commit or PR update.
+
+**Intake is not an approval loop:** Existing authorized Coordinator/Worker task continuation and same-PR corrections stay with that owner. An owner can make a decision directly to the acting Coordinator. Cross-department requests for code changes in a specific repository should also begin with its Manager unless continuing an already assigned stage.
 
 ## Routing decision algorithm
 

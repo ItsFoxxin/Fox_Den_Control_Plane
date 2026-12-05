@@ -1,4 +1,4 @@
-# Fox Den — Handoff Protocol v1.2
+# Fox Den — Handoff Protocol v1.4 candidate
 
 **Transport:** Copy the sending chat's complete final response into the addressed destination chat. Recipients should infer identity and purpose from the envelope, not require the full previous chat history. No agent-to-agent messaging is assumed.
 
@@ -9,7 +9,7 @@
 - **ESCALATION:** A genuine design/security/dependency blocker requires one specialist; provide a self-contained handoff.
 - **RECORD:** Information updated or verified; **no onward forwarding**. Use `NEXT ROUTE: NONE`.
 
-**Prefer one hop:** Command Center -> Coordinator for known work; Command Center -> Manager for unknown status; Command Center/owner -> Architect for major design. Coordinator -> Worker for implementation. Worker -> Coordinator with completion evidence. Coordinator -> Architect only for unresolved design issue. Manager -> Command Center only on requested or meaningful portfolio updates.
+**Manager-first for new repository intake:** Command Center -> read-only Manager -> Architect when design is needed, or Coordinator when execution-ready **and authorized**; Manager may also return investigation, decision or RECORD. Owner <-> Architect may brainstorm directly. Architect -> Coordinator after design and execution authorization. Existing Coordinator <-> Worker task loops and direct owner approval decisions do not need Manager handbacks. Manager -> Command Center reports only on request or meaningful portfolio review.
 
 ## Mandatory envelope for a routed prompt
 

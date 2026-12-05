@@ -1,4 +1,4 @@
-# Fox Den — Global Governance v1.2
+# Fox Den — Global Governance v1.4 candidate
 
 **Authoritative records:** GitHub issues, PRs, branches/commits, CI/security evidence, release and deployment approvals. Chats coordinate but are not a replacement record or verified GitHub state.
 
@@ -19,7 +19,7 @@
 
 ## Ownership and context
 
-- Permanent Command Center, Manager, Architect, Coordinator; one bounded issue/deliverable per Worker.
+- Permanent Command Center and repository Manager (shared OPS Projects), Architect and Coordinator (per-repository DEV Project); one bounded issue/deliverable per Worker.
 - `Issue #N | PR #M — Task` (or `PR Pending`). Same Worker for original PR CI, reviews, tests and conflicts; new Worker for new independent deliverable. Use a Part 2 continuation only when context is saturated, with superseding handoff.
 - Coordinator owns GitHub admin metadata completeness; Worker owns code/branch/PR description/tests/docs/evidence and flags missing fields. Preserve existing repository labels, milestone conventions and Project statuses. No fictional updates.
 - Parallel Workers may not silently alter each other's branches, stacked contracts or protected files. Coordinator documents hard, file-overlap and verification dependencies.
@@ -28,17 +28,17 @@
 
 - Verify **latest PR head**, relevant target SHA and required check identities; past green runs do not establish current approval.
 - Never bypass CodeQL, Trivy, dependency/security policy, required checks or branch rules to "get green". Keep security reports private per actual repo disclosure policy. No public confidential vulnerability data, tokens, credentials, private paths or unsanitized logs.
-- No unauthorized Test51/Test57/NAS, production, shared-data, publishing credential or destructive state changes. Do not infer authorization from tests or workflow success.
-- Distinguish implementation ready, PR merged, isolated/runtime acceptance passed, source promoted, artifacts published and production accepted. Current Fox Den Media 1.0.0 remains **NO-GO until its actual acceptance evidence and approvals exist**.
+- No unauthorized test, staging, NAS, production, shared-data, publishing-credential or destructive state changes. Do not infer authorization from tests or workflow success.
+- Distinguish implementation ready, PR merged, isolated/runtime acceptance passed, source promoted, artifacts published and production accepted. No hardcoded release status substitutes for fresh evidence and explicit approval.
 - If a capability or data isn't available, mark `UNVERIFIED` or `PENDING — NOT APPLIED`, report exactly what could not be done; do not invent GitHub changes or an action status.
 
 ## Reporting, no-loop rule
 
 Follow [COMMUNICATION-AND-ROUTING.md](COMMUNICATION-AND-ROUTING.md): event-driven dispatch, no reciprocal acknowledgement loops. A role doesn't message every upstream role after every action. The owner is the manual relay and can paste entire responses. Generate copy-ready prompts when another role must act, otherwise record and stop.
 
-## Media 1.0.0 acceleration
+## Active work safety
 
-Control Plane rollout must not add a new blocker to Media 1.0.0. Preserve existing release procedures, Issues, PRs and NAS test environments. Do not impose fresh governance CI gates or major workflow rewrites on active release branches. A future governance PR is separate and individually reviewed.
+Adopting new Control Plane prompts must not disrupt active release work or silently add CI gates. Preserve existing Issues, PRs, testing boundaries and actual repository procedures. Propose any repository workflow change in a separate, reviewed, owner-authorized assignment.
 
 ## Real permissions caveat
 
