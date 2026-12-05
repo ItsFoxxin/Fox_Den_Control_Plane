@@ -1,6 +1,6 @@
 # Fox Den Platform CI/CD — ChatGPT Project Starter Kit
 
-These Platform files integrate with the shared Fox Den Control Plane directory structure. They help configure **`PLAT | CI/CD & Release Engineering`** and starts an evidence-based, read-only review across Fox Den repositories.
+These Platform files integrate with the shared Fox Den Control Plane directory structure. They help configure **`PLAT | CI/CD & Release Engineering`** and start an evidence-based, read-only review across Fox Den repositories.
 
 **Recommended permanent chats:** `PLAT — Pipeline Architect & Auditor`, `PLAT — Coordinator`.  
 **On-demand role:** Independent Build & Release Validator.

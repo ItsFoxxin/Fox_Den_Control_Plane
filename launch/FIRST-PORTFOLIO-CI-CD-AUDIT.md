@@ -8,16 +8,9 @@
 
 ## Objective
 
-Independently assess CI/CD health and security across **all repositories currently available under GitHub owner `ItsFoxxin`**. Start with these eight known names but re-enumerate first to catch additions or renames:
+Independently assess CI/CD health and security across **all repositories currently accessible through authorized GitHub access** for owner `ItsFoxxin`. Re-enumerate the inventory at the start of each review and report the verified count. Do not treat the public baseline as an exhaustive list.
 
-1. `ItsFoxxin/Fox_Den_Media`
-2. `ItsFoxxin/Fox_Forge`
-3. `ItsFoxxin/Foxxinthetechguy_Website`
-4. `ItsFoxxin/Arch_Linux_Riced`
-5. `ItsFoxxin/Dead_Circuit`
-6. `ItsFoxxin/Gumiho`
-7. `ItsFoxxin/Media_Downloader`
-8. `ItsFoxxin/Fox_Den_Control_Plane`
+Public examples include `Fox_Den_Media`, `Fox_Forge`, `Arch_Linux_Riced`, `Gumiho`, `Media_Downloader` and `Fox_Den_Control_Plane`. Any **private** repository identity, issue, run link or security finding must remain in a private audit report, not this public governance repo.
 
 Use the Project's `CI-CD-AUDIT-RUBRIC.md`; read each repo's actual `AGENTS.md`, contribution/security policy, test/release guidance, and `.github/workflows/` **on both relevant integration and default/release branches**. Use fresh GitHub information; do not copy this Project's dated inventory as if current.
 
@@ -37,12 +30,12 @@ No workflow execution/re-runs, no PR updates, no repository settings changes. Do
 
 ### Deliverables
 
-1. A compact cross-repository matrix of current findings and evidence links.
+1. A compact cross-repository matrix with evidence links, **kept private if it includes private repositories**; public-safe summaries must omit their identity and evidence.
 2. Top risks, clearly classified P0/P1/P2/INFO/UNKNOWN, differentiating known defects from questions needing deeper verification.
 3. Quick wins vs changes that need design and independent review.
 4. An actionable backlog grouped by **owning repository**, with existing Issues/PRs reused where present.
 5. Suggested shared Platform policies only where they actually help; avoid unnecessary standardization.
-6. A separate concise **Director's briefing** suitable for Command Center.
+6. A separate concise **Director's briefing** for the private Command Center chat, protecting private repository details.
 7. **No Worker prompts yet.** For a concrete authorized fix, provide a complete handoff to the corresponding **read-only Repository Manager**, who decides Architect vs Coordinator routing. If not ready/authorized, report findings and stop with `NEXT ROUTE: NONE`.
 
 Audit rigor should be highest for repositories with active CI failures, artifact publishing, protected release gates or production exposure. This is a repository/pipeline inspection—not approval to deploy or publish.

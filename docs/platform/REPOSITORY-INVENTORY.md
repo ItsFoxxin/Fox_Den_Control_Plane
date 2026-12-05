@@ -1,34 +1,16 @@
-# Initial GitHub Actions Inventory — December 5, 2026
+# Public GitHub Actions Baseline — December 5, 2026
 
-**Evidence status:** live **read-only snapshot**, not a complete audit. Workflow files were listed via `.github/workflows/` on `dev` and `main` where those paths exist, and the four most recent available Actions runs were inspected. `UNKNOWN` denotes an unverified condition. Rerun the audit for up-to-date conclusions.
+**Status:** Partial, dated, read-only observation of **publicly accessible** Fox Den repositories. Not a completed CI security audit. Private repository names, runs, and findings are intentionally **omitted** from this public repository. An authorized auditor must enumerate *all* accessible repositories afresh and keep private output in an approved private channel.
 
-| Repo | `dev` workflow files | `main` workflow files | Most recent observed run | Notes to inspect |
-| --- | --- | --- | --- | --- |
-| `Fox_Den_Media` | 10 | 3 | Dec 5, active monorepo validation; contemporaneous CodeQL/Dependency Review/Trivy successes on a dependency-update branch | Check per-PR required gates, source-to-publish-to-deploy separation, security workflows and cost |
-| `Fox_Forge` | 1 | 1 | Dec 5, release-branch checks succeeded | Check 0.4.0 promotion gates, artifacts, branch policy, test evidence |
-| `Foxxinthetechguy_Website` | 1 | 1 | Dec 5, website checks succeeded on `dev` | Verify production package/browser tests and promotion rules |
-| `Arch_Linux_Riced` | 1 | none observed | Dec 3, Layered CI succeeded on lock-screen branch | Verify intended `main` gate, local security acceptance and why CI source is dev-only |
-| `Dead_Circuit` | 5 | 5 | Dec 5, latest run in progress after two failed runs on same feature branch | Review failing checks, release/export gates and engine/toolchain matrix |
-| `Gumiho` | 2 | 2 | Oct 15, dev and stable CI succeeded | Verify both supported client/relay builds and absence of recent changes |
-| `Media_Downloader` | 1 | none observed | Oct 31, validation succeeded | Legacy status: confirm whether active CI is still required or repo is effectively archival |
-| `Fox_Den_Control_Plane` | none observed | none observed | No Actions runs recorded | Governance/docs-only: assess Markdown lint/prompt regression tests proportionately, not full application CI |
+| Public repository | `dev` workflows observed | `main` workflows observed | Snapshot observation | Follow-up |
+| --- | ---: | ---: | --- | --- |
+| `Fox_Den_Media` | 10 | 3 | Monorepo validation active; CodeQL, Dependency Review and Trivy recent successes | Inspect gate enforcement, publish/deploy separation and cost |
+| `Fox_Forge` | 1 | 1 | Release-branch checks succeeded | Verify source promotion and required checks |
+| `Arch_Linux_Riced` | 1 | None observed | Layered CI succeeded on animated-lock branch | Verify intended main-branch policy and local acceptance |
+| `Gumiho` | 2 | 2 | Development/stable checks succeeded in October | Verify current requirements and supported targets |
+| `Media_Downloader` | 1 | None observed | Validation succeeded in October | Determine whether legacy maintenance remains active |
+| `Fox_Den_Control_Plane` | None observed | None observed | No Actions runs found | Assess proportionate docs and link validation |
 
-## Verified example run URLs
+**Public evidence examples:** [Media monorepo](https://github.com/ItsFoxxin/Fox_Den_Media/actions/runs/47502201203), [Media CodeQL](https://github.com/ItsFoxxin/Fox_Den_Media/actions/runs/47502200938), [Arch](https://github.com/ItsFoxxin/Arch_Linux_Riced/actions/runs/47161374590), [FoxForge](https://github.com/ItsFoxxin/Fox_Forge/actions/runs/47501754799), [Gumiho](https://github.com/ItsFoxxin/Gumiho/actions/runs/38792284286), [Media Downloader](https://github.com/ItsFoxxin/Media_Downloader/actions/runs/41194087959).
 
-- Website: https://github.com/ItsFoxxin/Foxxinthetechguy_Website/actions/runs/47453244410
-- Fox Den Media CodeQL: https://github.com/ItsFoxxin/Fox_Den_Media/actions/runs/47502200938
-- Fox Den Media monorepo (in progress at snapshot): https://github.com/ItsFoxxin/Fox_Den_Media/actions/runs/47502201203
-- Arch Linux Riced: https://github.com/ItsFoxxin/Arch_Linux_Riced/actions/runs/47161374590
-- Dead Circuit recent failure: https://github.com/ItsFoxxin/Dead_Circuit/actions/runs/47502529599
-- Dead Circuit subsequent in-progress run: https://github.com/ItsFoxxin/Dead_Circuit/actions/runs/47502760390
-- FoxForge: https://github.com/ItsFoxxin/Fox_Forge/actions/runs/47501754799
-- Gumiho: https://github.com/ItsFoxxin/Gumiho/actions/runs/38792284286
-- Media Downloader: https://github.com/ItsFoxxin/Media_Downloader/actions/runs/41194087959
-
-## Important distinctions
-
-- A workflow file's presence does not prove its jobs are **required** by active branch protections or rulesets.
-- No CI runs found does not establish that CI is required or lacking; docs-only and dormant repositories may need fewer gates.
-- Recent failures do not establish a current unresolved defect when a later run is still in progress.
-- Private repository security details belong in private reports; this inventory intentionally contains only generic CI status.
-- Branch settings, exact job checks, package usage and storage retention **were not verified** in this initial inventory.
+A workflow file's presence does **not** prove it is required by a ruleset. Recent failure doesn't prove an unresolved issue; no observed runs doesn't prove missing CI. Branch rules, exact job contexts, artifact storage and retention were **not independently verified** in this snapshot.

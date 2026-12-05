@@ -1,6 +1,6 @@
 # PLAT | CI/CD & Release Engineering — Start Here
 
-**Version:** 0.1 proposal | **Snapshot date:** December 5, 2026 | **Scope:** eight repositories accessible under `ItsFoxxin` | **GitHub changes:** none
+**Version:** 0.1 proposal | **Snapshot date:** December 5, 2026 | **Scope:** repositories enumerated using authorized GitHub access | **GitHub changes:** none
 
 This kit fills a gap in the existing Fox Den Control Plane: the Control Plane has generic role and governance files, but has not had a dedicated **Platform** role/instruction set. These files are staged in a review branch of the Control Plane repository. They are proposed instructions for your ChatGPT Project and do not automatically change any ChatGPT Project settings.
 
@@ -9,7 +9,7 @@ This kit fills a gap in the existing Fox Den Control Plane: the Control Plane ha
 1. Rename your existing empty CI/CD ChatGPT Project to **`PLAT | CI/CD & Release Engineering`**, if not already named that way.
 2. Paste the full content of [`project-instructions/PLATFORM-PROJECT.md`](../../project-instructions/PLATFORM-PROJECT.md) into the Project **instructions** (not as a new chat).
 3. Upload the three existing authoritative shared governance documents as Project files: `OPERATING-POLICY.md`, `COMMUNICATION-AND-ROUTING.md`, `HANDOFF-PROTOCOL.md`. Use the current copies from the Control Plane, rather than conflicting copies from old zip archives.
-4. Upload **[`docs/platform/REPOSITORY-INVENTORY.md`](REPOSITORY-INVENTORY.md)** and **[`templates/CI-CD-AUDIT-RUBRIC.md`](../../templates/CI-CD-AUDIT-RUBRIC.md)** as Project reference files. Inventory is a dated starting point; it is **not** authoritative live state.
+4. Upload the **dated public-safe** [`docs/platform/REPOSITORY-INVENTORY.md`](REPOSITORY-INVENTORY.md) and **[`templates/CI-CD-AUDIT-RUBRIC.md`](../../templates/CI-CD-AUDIT-RUBRIC.md)** as Project reference files. Inventory is a dated starting point; it is **not** authoritative live state.
 5. Create permanent chat **`PLAT — Pipeline Architect & Auditor`**. Paste [`roles/PIPELINE-ARCHITECT-AND-AUDITOR.md`](../../roles/PIPELINE-ARCHITECT-AND-AUDITOR.md) into its initial message.
 6. Create permanent chat **`PLAT — Coordinator`**. Paste [`roles/PLATFORM-COORDINATOR.md`](../../roles/PLATFORM-COORDINATOR.md) into its initial message.
 7. Start your actual all-repository audit by pasting **all** of [`launch/FIRST-PORTFOLIO-CI-CD-AUDIT.md`](../../launch/FIRST-PORTFOLIO-CI-CD-AUDIT.md) into the **Pipeline Architect & Auditor** chat. You need not forward anything to the Coordinator until there are concrete, authorized remediation tasks or meaningful cross-repo decisions.
@@ -26,7 +26,7 @@ The Platform Coordinator is useful for shared standards, sequencing and cross-re
 
 ## What the first audit should deliver
 
-- An evidence-linked matrix for all eight repositories.
+- An evidence-linked matrix for **all currently accessible** repositories. Keep any private-repo rows and evidence in a private channel.
 - Baseline workflow inventory: development, release, static analysis, dependency scanning, image/artifact and documentation checks.
 - Separate verification of actual required status checks and branch rulesets; don't assume workflow existence means enforcement.
 - A short risk-ranked backlog, with **no changes yet**.
@@ -35,6 +35,6 @@ The Platform Coordinator is useful for shared standards, sequencing and cross-re
 ## Boundaries
 
 - **READ ONLY until explicitly authorized.** No creation/edit of repo files, branch protection, GitHub settings, secrets, runners, workflow reruns, releases, tags, deployments or PRs.
-- Don't enforce identical CI on unlike repositories. The docs-only Control Plane and legacy Media Downloader have different needs than a production-releasing media monorepo or Godot game.
+- Don't enforce identical CI on unlike repositories. The docs-only Control Plane and legacy Media Downloader have different needs than a production-releasing media monorepo or another game repository.
 - No production deployment or release decisions are delegated by a green CI run.
-- Treat actual credentials and repo-private evidence as confidential; redact before sharing beyond the authorized Project.
+- Treat private repository identifiers, CI run URLs and sensitive findings as confidential; do not publish them back into this public Control Plane repo.
