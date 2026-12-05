@@ -1,6 +1,6 @@
 # Fox Den Control Plane
 
-**Public governance and prompt library · v1.3 proposal**
+**Public governance and prompt library · v1.4 candidate (review branch)**
 
 Versioned, reusable instructions for human-supervised development across multiple GitHub repositories. The Control Plane provides the **rules and handoff contracts**; FoxForge can later implement an execution engine without owning or overriding those rules.
 
@@ -12,7 +12,7 @@ Versioned, reusable instructions for human-supervised development across multipl
 - **Coordinator**: scopes Issues, assigns focused Workers, handles GitHub metadata and authorized integration.
 - **Worker**: one narrowly bounded Issue/PR, implementation, tests, documentation, and evidence.
 
-Use the shortest route: Command Center → Coordinator for known authorized work; → Manager for investigation; → Architect for design. Manual full-response copy/paste is the initial relay mechanism. Chats do not independently message one another. **No acknowledgment loops:** only route when a real action, owner decision, or material escalation is necessary.
+For **new repository-specific requests through Command Center**, route **Command Center → read-only Repository Manager → Architect (design) or Coordinator (authorized implementation)**. The Manager classifies; it does not authorize execution. Existing authorized Coordinator ↔ Worker continuations and owner ↔ Architect brainstorming do not require repetitive intake. Manual full-response copy/paste is the initial relay mechanism. Chats do not independently message one another. **No acknowledgment loops:** only route when a real action, owner decision, or material escalation is necessary.
 
 ## Get started
 
@@ -30,4 +30,4 @@ GitHub is authoritative for Issues, PRs, checks, dependencies and releases. A pr
 
 ## Status
 
-This initial governance import is a proposal for review, not approval of agent autonomy, changed repository protections, or a deployment. No license has been selected by the owner.
+These are proposed v1.4 changes on a review branch, not automatically installed role instructions. Review [Governance Decisions](governance/GOVERNANCE-DECISIONS.md), [Setup Checklist](docs/SETUP-CHECKLIST.md), [File Manifest](docs/FILE-MANIFEST.md), and the [Platform CI/CD Setup](docs/platform/START-HERE.md). Existing chats require deliberate prompt updates; no automatic deployment occurs. No license has been selected by the owner.
